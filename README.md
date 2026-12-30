@@ -2,6 +2,8 @@
 
 `gemini_camera` 是面向奥比中光 Gemini 一代的 C++ 驱动，支持 ROS 2 Humble。启动后，RViz2 同时显示彩色图、深度图和按距离着色的 XYZ 点云。驱动读取相机的出厂标定，发布相机内参和静态 TF。
 
+![Gemini 一代在 RViz2 中的实机画面，中央为按距离着色的点云，右上为深度图，右下为彩色图](docs/images/gemini-rviz2.png)
+
 | 实测环境 | 配置 |
 | --- | --- |
 | 系统 | Ubuntu 22.04 x86_64，ROS 2 Humble，RViz2 |
