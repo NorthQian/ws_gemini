@@ -1,0 +1,119 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Help Height: 48
+    Property Tree Widget:
+      Expanded:
+        - /Global Options1
+        - /Status1
+      Splitter Ratio: 0.54
+    Tree Height: 420
+Visualization Manager:
+  Class: ""
+  Enabled: true
+  Name: root
+  Global Options:
+    Background Color: 22; 28; 37
+    Fixed Frame: camera_link
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Alpha: 0.32
+      Color: 142; 164; 185
+      Cell Size: 0.25
+      Plane: XY
+      Plane Cell Count: 10
+      Normal Cell Count: 0
+      Reference Frame: <Fixed Frame>
+      Offset:
+        X: 1.25
+        Y: 0
+        Z: -0.45
+      Value: true
+    - Class: rviz_default_plugins/PointCloud2
+      Name: PointCloud2
+      Enabled: true
+      Topic:
+        Value: /camera/depth/points
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Depth: 1
+        Filter size: 2
+      Position Transformer: XYZ
+      Color Transformer: AxisColor
+      Axis: X
+      Use Fixed Frame: true
+      Autocompute Value Bounds:
+        Value: false
+        Min Value: 0.25
+        Max Value: 2.5
+      Style: Points
+      Size (Pixels): 2
+      Alpha: 1
+      Decay Time: 0
+      Selectable: true
+      Value: true
+    - Class: rviz_default_plugins/Image
+      Name: Image
+      Enabled: true
+      Topic:
+        Value: /camera/color/image_raw
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Depth: 1
+      Value: true
+    - Class: rviz_default_plugins/Image
+      Name: Image
+      Enabled: true
+      Topic:
+        Value: /camera/depth/image_raw
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Depth: 1
+      Normalize Range: false
+      Min Value: 0
+      Max Value: 2500
+      Value: true
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+      Line color: 255; 230; 120
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: Current View
+      Target Frame: <Fixed Frame>
+      Distance: 2.0
+      Focal Point:
+        X: 1
+        Y: 0
+        Z: 0
+      Near Clip Distance: 0.01
+      Pitch: 0.09
+      Yaw: 3.141593
+      Value: Orbit (rviz)
+    Saved: ~
+Window Geometry:
+  Height: 900
+  Width: 1800
+  X: 80
+  Y: 60
+  Hide Left Dock: false
+  Hide Right Dock: false
+  Displays:
+    collapsed: false
+  Image:
+    collapsed: false
+  QMainWindow State: 000000ff00000000fd0000000200000000000000eb00000248fc0200000001fb000000100044006900730070006c006100790073010000003d00000248000000be00ffffff000000010000016300000248fc0200000002fb0000000a0049006d006100670065010000003d0000012f0000002800fffffffb0000000a0049006d0061006700650100000172000001130000002800ffffff000002880000024800000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<profiles xmlns="http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles">
+  <transport_descriptors>
+    <transport_descriptor>
+      <transport_id>gemini_shm</transport_id>
+      <type>SHM</type>
+      <!-- A single 640x400 XYZ message occupies 3,072,000 bytes. -->
+      <segment_size>33554432</segment_size>
+    </transport_descriptor>
+    <transport_descriptor>
+      <transport_id>udp</transport_id>
+      <type>UDPv4</type>
+      @loopback@
+    </transport_descriptor>
+  </transport_descriptors>
+  <participant profile_name="gemini" is_default_profile="true">
+    <rtps>
+      <userTransports>
+        <transport_id>gemini_shm</transport_id>
+        <transport_id>udp</transport_id>
+      </userTransports>
+      <useBuiltinTransports>false</useBuiltinTransports>
+    </rtps>
+  </participant>
+</profiles>

@@ -1,0 +1,42 @@
+# ROS 2 / colcon workspaces
+/build/
+/install/
+/log/
+/Log/
+/.colcon/
+/.ros/
+
+# Downloaded vendor SDK (restored by tools/prepare_sdk.sh)
+/src/gemini_camera/vendor/OrbbecSDK/
+
+# CMake and compiled objects
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.o
+*.a
+*.so
+*.so.*
+*.log
+
+# Python and local test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.coverage
+
+# Local IDE state, secrets and sensor recordings
+.vscode/
+.idea/
+.cache/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.bag
+*.db3
+*.mcap
+/rosbag2_*/
